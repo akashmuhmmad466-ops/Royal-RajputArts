@@ -1,0 +1,53 @@
+<?php include 'config.php'; ?>
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Rajput Arts</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Rajput Arts</h1>
+<p>Ladies Dress Collection</p>
+
+</header>
+
+<div class="products">
+
+<?php
+
+$q = mysqli_query($conn,"SELECT * FROM products");
+
+while($row=mysqli_fetch_array($q)){
+
+?>
+
+<div class="card">
+
+<img src="images/<?php echo $row['image']; ?>">
+
+<h3><?php echo $row['name']; ?></h3>
+
+<p class="price">Rs <?php echo $row['price']; ?></p>
+
+<a href="https://wa.me/923261011151?text=I want <?php echo $row['name']; ?>">
+
+<button>Order on WhatsApp</button>
+
+</a>
+
+</div>
+
+<?php } ?>
+
+</div>
+
+</body>
+</html>

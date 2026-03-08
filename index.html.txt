@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Rajput Arts</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Rajput Arts</h1>
+<p>Ladies Dress Collection</p>
+
+</header>
+
+<div class="products">
+
+<div class="card">
+
+<img src="images/dress1.jpg">
+
+<h3>Printed Lawn Suit</h3>
+
+<p class="price">Rs 2500</p>
+
+<a href="https://wa.me/923261011151?text=I want this Printed Lawn Suit">
+
+<button>Order on WhatsApp</button>
+
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

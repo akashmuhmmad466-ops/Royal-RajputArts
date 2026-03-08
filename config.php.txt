@@ -1,0 +1,9 @@
+<?php
+
+$conn = mysqli_connect("localhost","root","","rajputarts");
+
+if(!$conn){
+echo "Database Not Connected";
+}
+
+?>
